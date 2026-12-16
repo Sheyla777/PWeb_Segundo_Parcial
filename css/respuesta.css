@@ -30,6 +30,21 @@
     display: none;
 }
 
+@media (hover: none) {
+  .proximos-pasos .contenedor-efecto {
+      display: flex !important;
+      opacity: 1 !important;
+  }
+}
+
+
+
+
+@media (hover: hover) and (pointer: fine) {
+  .mi-boton:hover {
+    background-color: #0056b3;
+  }
+}
 
 @media (max-width: 1110px) {
     .efecto-header {
