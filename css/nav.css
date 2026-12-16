@@ -1,0 +1,123 @@
+/* CONFIGURACIÓN DE LA CABECERA */
+
+.cabecera {
+    position: relative;
+    z-index: 1000;
+}
+
+/* MENÚ PARA COMPUTADORAS */
+
+.cabecera nav {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* OCULTAR CHECKBOX */
+
+.menu-check {
+    display: none;
+}
+
+/* OCULTAR ICONO EN COMPUTADORAS */
+
+.menu-icon {
+    display: none;
+    font-size: 28px;
+    color: #f2f1e4;
+    cursor: pointer;
+}
+
+.menu-icon .icono-cerrar {
+    display: none;
+}
+
+/* MENÚ RESPONSIVE PARA CELULARES */
+
+@media (max-width: 768px) {
+
+    .cabecera {
+        flex-wrap: nowrap;
+        padding: 15px;
+    }
+
+    .marca img {
+        width: 140px;
+        height: auto;
+    }
+
+    /* Mostrar el icono hamburguesa */
+
+    .menu-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+    }
+
+    /* Ocultar visualmente el checkbox,
+       manteniendo el acceso por teclado */
+
+    .menu-check {
+        display: block;
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        opacity: 0;
+    }
+
+    .menu-check:focus-visible + .menu-icon {
+        outline: 2px solid #f2f1e4;
+    }
+
+    /* Ocultar la barra de navegación */
+
+    .cabecera nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        background-color: #0a1a27;
+        border-bottom: 1px solid #39546a;
+        padding: 10px 0;
+        gap: 0;
+    }
+
+    /* Adaptar los botones al ancho */
+
+    .cabecera nav .boton {
+        width: 100%;
+    }
+
+    .cabecera nav a {
+        display: block;
+        width: 100%;
+        padding: 15px;
+        text-align: center;
+        font-size: 16px;
+        border-radius: 0;
+        border-bottom: 1px solid #39546a;
+    }
+
+    /* Abrir menú al marcar el checkbox */
+
+    .menu-check:checked ~ nav {
+        display: flex;
+    }
+
+    /* Ocultar icono hamburguesa */
+
+    .menu-check:checked + .menu-icon .icono-abrir {
+        display: none;
+    }
+
+    /* Mostrar icono de cerrar */
+
+    .menu-check:checked + .menu-icon .icono-cerrar {
+        display: inline-block;
+    }
+}
