@@ -33,3 +33,26 @@
         animation: none;
     }
 }
+/* efecto animista de contacto imagen */
+.contacto-imagen {
+    animation: fade-in-left 0.9s ease-out both;
+}
+
+@keyframes fade-in-left {
+    0% {
+        transform: translateX(-30px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .contacto-imagen,
+    .estado-canal::before {
+        animation: none;
+    }
+}
