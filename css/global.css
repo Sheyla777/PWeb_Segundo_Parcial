@@ -94,6 +94,42 @@ img {
     max-height: 450px;
     object-fit: contain;
 }
+/* Imagen portada con efecto - ANIMISTA */
+
+.slit-in-vertical {
+    -webkit-animation: fade-in-bck  1.5s ease-out both;
+    animation: fade-in-bck  1.5s ease-out both;
+}
+
+/**
+ * ----------------------------------------
+ * animation fade-in-bck
+ * ----------------------------------------
+ */
+@-webkit-keyframes fade-in-bck {
+  0% {
+    -webkit-transform: translateZ(80px);
+            transform: translateZ(80px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: translateZ(0);
+            transform: translateZ(0);
+    opacity: 1;
+  }
+}
+@keyframes fade-in-bck {
+  0% {
+    -webkit-transform: translateZ(80px);
+            transform: translateZ(80px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: translateZ(0);
+            transform: translateZ(0);
+    opacity: 1;
+  }
+}
 
 footer {
     padding: 20px;
